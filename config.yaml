@@ -1,3 +1,4 @@
-i
-environment: development
+environments:
+  - development
+  - qa
 deployment_environment: production
