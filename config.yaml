@@ -1,2 +1,3 @@
-environment: staging
+i
+environment: development
 deployment_environment: production
